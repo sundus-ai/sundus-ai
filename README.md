@@ -1,16 +1,19 @@
-## Hi there 👋
+# ⚡ Sundus.AI
 
-<!--
-**sundus-ai/sundus-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine Learning Engineer focused on AI
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Python • PyTorch • TensorFlow • Scikit-learn
+
+## Featured Projects
+
+Coming soon...
+
+## Reach me
+
+[LinkedIn](Sundus.ai) • [Email](mailto:eng.sundusmoho@gmail.com)
+
+---
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Zundus&show_icons=true&theme=dark&hide_border=true)
